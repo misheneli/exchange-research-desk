@@ -31,3 +31,20 @@ python brief.py > integration-brief.md
 ```
 
 Only excerpts from public documentation are provided to the model. The script drops items without an exact matching source quote. Review whether the cited quote actually supports each proposed requirement before using the brief.
+
+## Review documentation changes
+
+Run the offline example:
+
+```sh
+python3 changes.py --demo
+```
+
+See [the example change report](example-changes.md) for a synthetic change to
+a recovery instruction. The example uses its own in-memory store.
+
+After collecting two distinct versions with `desk.py`, use
+`python changes.py --venue okx` to compare the latest pair. The report shows
+the old and new text, version hashes, and suggested checks for sequence
+continuity, snapshot recovery, and subscriptions. The suggestions come from
+keyword rules, so an engineer reviews their applicability.
