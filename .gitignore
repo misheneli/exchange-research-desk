@@ -1,0 +1,6 @@
+__pycache__/
+*.sqlite
+.venv/
+report.md
+.env
+integration-brief.md
